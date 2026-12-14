@@ -1,0 +1,104 @@
+LEDGERLEAF LANDING PAGE - CONTENT DECK
+Made up for Workora practice. Use these words in your design; shorten them if you need to.
+=====================================================================================
+
+NAVIGATION
+- Logo: LedgerLeaf
+- Links: Features, Pricing, Reviews, FAQ
+- Log in
+- Main button: Start free trial
+
+HERO
+Headline (choose one, or write your own from these):
+- Bills in seconds. Payments in days, not weeks.
+- Make bills, send reminders, get paid sooner.
+- The billing app your shop will actually use.
+Supporting copy:
+- Make GST-ready invoices on your phone, send them on WhatsApp, and see who has paid at a glance.
+  Your accountant gets everything in one place.
+Main button: Start free trial
+Second action: Book a demo
+Small print under the buttons: 14 days free. No card needed. Cancel any time.
+Mockup: practice/product-mockup.png (the LedgerLeaf dashboard)
+
+PROOF STRIP
+- 18,000 shops in 140 cities
+- Rs 42 crore invoiced last month
+- 4.7 out of 5 from 2,100 reviews
+Logo line: Trusted by shops like these (logos in practice/logos)
+
+FEATURES (pick three to six)
+1. Bills in seconds - Pick items, tap Send. Your logo and details are added for you.
+2. Reminders that get you paid - Polite WhatsApp reminders go out on the due date, so you do not
+   have to chase anyone.
+3. See who owes you - One screen shows every unpaid bill, oldest first.
+4. Stock that keeps itself - Items sold are taken out of stock. Get an alert when something runs low.
+5. Reports your accountant likes - Sales, tax and payment reports, ready to download each month.
+6. Works on any device - Phone, tablet or laptop. Your data stays in step everywhere.
+
+HOW IT WORKS (optional section)
+1. Add your shop details and logo. (2 minutes)
+2. Add your items, or import them from a spreadsheet.
+3. Make your first bill and send it on WhatsApp.
+
+PRICING
+Section heading: Simple prices. No surprises.
+Switch: Monthly / Yearly (2 months free)
+Free - Rs 0
+  - Up to 20 invoices a month
+  - 1 user
+  - Bills on WhatsApp and email
+  Button: Start for free
+Shop - Rs 299 a month, or Rs 2,990 a year  (badge: Most popular)
+  - Unlimited invoices
+  - WhatsApp payment reminders
+  - Stock tracking and low-stock alerts
+  - 2 users
+  Button: Start free trial
+Business - Rs 799 a month, or Rs 7,990 a year
+  - Everything in Shop
+  - 5 users and several shops
+  - Accountant access
+  - Priority support
+  Button: Start free trial
+Note under the cards: Prices include tax. Change or cancel your plan any time.
+
+TESTIMONIALS (made-up people)
+- "My customers pay faster since the WhatsApp reminders started. I stopped making awkward calls."
+  Farhan, Metro Mobiles, Lucknow
+- "Billing used to take me an hour every evening. Now I close the shop and go home."
+  Lakshmi, Leaf and Loom Silks, Madurai
+- "My accountant logs in and finds everything. Tax time is no longer a fight."
+  Gurpreet, Bright Paints Depot, Ludhiana
+
+FAQ
+Q: Is there really a free plan?
+A: Yes. The Free plan lets you make up to 20 invoices a month for as long as you like.
+Q: Do I need a card to start the trial?
+A: No. Start the 14-day trial with your mobile number. Choose a plan only if you want to continue.
+Q: Can I use LedgerLeaf on my phone?
+A: Yes. It works in the browser on any phone, tablet or laptop, and there is an Android app.
+Q: Can my accountant see my books?
+A: Yes, on the Business plan. Invite your accountant by email; they see reports but cannot change
+   your bills.
+Q: What happens to my data if I stop paying?
+A: You can download all your bills and reports at any time, including after you cancel.
+Q: Can I import my old bills and items?
+A: Yes. Upload a spreadsheet of items or customers, and we copy them in for you.
+Q: Does it work without internet?
+A: You can make bills offline in the Android app. They are sent when you are back online.
+Q: Can I change my plan later?
+A: Yes, up or down, at any time. The price changes from your next bill.
+
+FINAL CALL TO ACTION
+Heading: Spend less time on bills and more time in your shop.
+Button: Start free trial
+Second: Book a demo
+
+FOOTER
+Product: Features, Pricing, Android app, Updates
+Company: About, Careers, Contact
+Help: Help centre, Video guides, Status
+Legal: Privacy policy, Terms of use
+Contact: hello@example.com
+Copyright line: (c) 2026 LedgerLeaf (made-up company for practice)
